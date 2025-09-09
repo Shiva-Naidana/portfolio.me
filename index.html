@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siva Durga Prasad Naidana - Portfolio</title>
+    <style>
+        /* ===== Base ===== */
+        
+         :root {
+            --primary: #4a90e2;
+            --accent: #9013fe;
+            --bg: #f5f7fa;
+            --text: #2b2b2b;
+            --muted: #6b7280;
+        }
+        
+        * {
+            box-sizing: border-box
+        }
+        
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+        /* ===== Header ===== */
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: #fff;
+            text-align: center;
+            padding: 56px 20px 40px;
+        }
+        
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 2.2rem;
+            letter-spacing: .3px
+        }
+        
+        header p {
+            margin: 6px 0;
+            color: #eef2ff
+        }
+        
+        .links {
+            margin-top: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+        
+        .links a {
+            display: inline-block;
+            padding: 10px 14px;
+            background: rgba(255, 255, 255, .12);
+            border: 1px solid rgba(255, 255, 255, .25);
+            border-radius: 999px;
+            backdrop-filter: saturate(140%) blur(4px);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform .2s ease, background .2s ease;
+        }
+        
+        .links a:hover {
+            transform: translateY(-2px);
+            background: rgba(255, 255, 255, .2)
+        }
+        /* ===== Sections ===== */
+        
+        section {
+            padding: 50px min(8vw, 80px)
+        }
+        
+        h2 {
+            color: var(--primary);
+            margin: 0 0 20px;
+            border-left: 6px solid var(--accent);
+            padding-left: 10px;
+            letter-spacing: .2px
+        }
+        
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 22px;
+            margin-bottom: 22px;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, .06);
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 36px rgba(0, 0, 0, .08)
+        }
+        
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0
+        }
+        
+        li {
+            padding-left: 22px;
+            position: relative;
+            margin: 8px 0
+        }
+        
+        li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: var(--accent)
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 22px 16px 40px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Siva Durga Prasad Naidana</h1>
+        <p>Kirlampudi, Kakinada, Andhra Pradesh – 533431</p>
+
+        <!-- Clickable contact links -->
+        <div class="links" aria-label="Contact Links">
+            <a href="mailto:shivanaidana@gmail.com" aria-label="Send email to Siva">📧 shivanaidana@gmail.com</a>
+            <a href="tel:+918331954695" aria-label="Call Siva">📞 +91 83319 54695</a>
+            <a href="https://github.com/Shiva-Naidana" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile">🐙 GitHub</a>
+            <a href="https://www.linkedin.com/in/shiva-naidana-998936298/" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile">💼 LinkedIn</a>
+        </div>
+    </header>
+
+    <section>
+        <h2>Career Objective</h2>
+        <div class="card">
+            Motivated Electronics and Communication Engineering undergraduate (2026) with strong interest in Artificial Intelligence, Machine Learning, and Full-Stack Development. Skilled in Python, Java, Django, and ReactJS, with hands-on project and internship
+            experience. Seeking an AI/ML Developer Intern role to apply technical expertise, enhance problem-solving skills, and contribute to impactful AI solutions.
+        </div>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="card">
+            <ul>
+                <li><b>Programming Languages:</b> Python, Java, C (basic), JavaScript (basic)</li>
+                <li><b>Frameworks & Tools:</b> Django, ReactJS, Figma, Git, GitHub, VS Code, Jupyter Notebook</li>
+                <li><b>AI/ML Libraries:</b> TensorFlow, PyTorch, Scikit-learn, NLTK, Pandas, NumPy</li>
+                <li><b>Web Technologies:</b> HTML, CSS, Bootstrap</li>
+                <li><b>Databases:</b> SQLite, MySQL</li>
+                <li><b>Concepts:</b> Machine Learning, NLP, Recommendation Systems, REST APIs, UI/UX Principles</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <div class="card">
+            <h3>SkyCart – E-commerce Website (Django)</h3>
+            Built a Django-based e-commerce platform with user authentication, product catalog, shopping cart, order management, and Razorpay payment integration. Added category-based product display, dynamic cart updates, and a responsive Bootstrap UI.
+        </div>
+        <div class="card">
+            <h3>Sentiment Analysis (NLP, ML)</h3>
+            Developed a sentiment analysis model to classify reviews as positive/negative. Implemented preprocessing steps: tokenization, stopword removal, TF-IDF. Achieved reliable accuracy using Logistic Regression & Naive Bayes.
+        </div>
+        <div class="card">
+            <h3>Movie Recommendation System</h3>
+            Designed a recommendation system using collaborative filtering and cosine similarity to provide personalized movie suggestions.
+        </div>
+    </section>
+
+    <section>
+        <h2>Internships</h2>
+        <div class="card">
+            <h3>AI/ML Intern – SmartBridge (May 2025 – Jul 2025)</h3>
+            Hands-on experience in AI/ML model development and deployment. Worked on real-time datasets and applied AI/Deep Learning models.
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="card">
+            <b>BTech in Electronics and Communication Engineering</b><br/> Aditya College of Engineering & Technology, Andhra Pradesh<br/> Expected Graduation: 2026 | CGPA: 8.54/10
+        </div>
+    </section>
+
+    <section>
+        <h2>Certifications</h2>
+        <div class="card">
+            <ul>
+                <li>Java – Scalar</li>
+                <li>Python – Scalar</li>
+                <li>AI/ML – SmartBridge</li>
+                <li>UI/UX Design – Great Learning Academy</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Achievements</h2>
+        <div class="grid">
+            <div class="card">Solved 500+ coding problems on HackerRank – @shivanaidana</div>
+            <div class="card">Solved 50+ problems on CodeChef – Shiva Naidana</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Strengths</h2>
+        <div class="grid">
+            <div class="card">Quick learner with analytical problem-solving skills</div>
+            <div class="card">Strong foundation in AI/ML applications and full-stack development</div>
+            <div class="card">Teamwork, adaptability, and effective communication</div>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Siva Durga Prasad Naidana • Built with HTML & CSS
+    </footer>
+
+</body>
+
+</html>
